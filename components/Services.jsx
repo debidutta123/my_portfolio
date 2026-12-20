@@ -23,14 +23,14 @@ const Services = () => {
                 whileInView={{ y: 0, opacity: 1 }}
                 transition={{ delay: 0.5, duration: 0.5 }}
                 className='text-center text-5xl font-Ovo'>
-                My Services</motion.h2>
+                My Expertise</motion.h2>
 
             <motion.p
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ delay: 0.7, duration: 0.5 }}
                 className='text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo'>
-                Full-stack developer skilled in Python, React, Django, and MongoDB, passionate about building modern and scalable web applications.</motion.p>
+                Focused on medical equipment engineering, healthcare technology, technical troubleshooting, and maintaining reliable medical systems.</motion.p>
 
             <motion.div
                 initial={{ opacity: 0 }}
@@ -59,3 +59,20 @@ const Services = () => {
 };
 
 export default Services;
+
+
+
+
+
+// # My Areas of Expertise
+
+// Hands-on experience with a range of medical equipment, including anesthesia systems, ventilators, diagnostic equipment, and neonatal care devices.
+
+// ### 1. Anesthesia & Ventilation Systems
+// Experience with anesthesia machines, ventilators, and SLE systems, focusing on equipment functionality, maintenance, and troubleshooting.
+
+// ### 2. Diagnostic & Cardiac Equipment
+// Working with ECG and TMT systems, supporting equipment maintenance, performance checks, and technical troubleshooting.
+
+// ### 3. Neonatal Care Equipment
+// Experience with infant warmers and phototherapy units, supporting equipment functionality, maintenance, and reliable operation.
