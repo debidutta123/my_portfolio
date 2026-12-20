@@ -44,11 +44,7 @@ const About = ({ isDarkMode }) => {
                 >
 
                     <p className='mb-10 max-w-2xl font-Ovo leading-relaxed text-justify'>
-                        I’m a passionate Full-Stack Developer skilled in the MERN stack and Python.
-                        I specialize in building dynamic, scalable web applications using technologies like
-                        React, Node.js, Express, and MongoDB, while also leveraging Python for automation,
-                        data handling, and backend development. I enjoy turning ideas into clean, efficient,
-                        and user-friendly digital experiences.
+                        I’m a Service Engineer at Wipro GE Healthcare Pvt. Ltd., specializing in medical equipment and healthcare technology. I work with advanced medical systems, focusing on equipment maintenance, technical troubleshooting, diagnostics, and system performance. With a background in Electrical and Computer Engineering, I’m driven by a passion for technology, problem-solving, and delivering reliable solutions that support better healthcare.
                     </p>
 
                     <motion.ul

@@ -24,14 +24,14 @@ const Header = () => {
         whileInView={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.5 }}
         className='text-3xl sm:text-6xl lg:text-[66px] font-Ovo'>
-        Full-Stack Developer skilled in MERN and Python.</motion.h1>
+        Service Engineer at Wipro GE HealthCare Pvt. Ltd.</motion.h1>
 
       <motion.p
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 0.7 }}
         className='max-w-2xl mx-auto font-Ovo'>
-        I’m a passionate Full-Stack Developer from India with a strong foundation in the MERN stack and Python.
+        Passionate about medical technology, healthcare systems, and engineering excellence.
       </motion.p>
 
       <div className='flex flex-col sm:flex-row items-center gap-4 mt-4'>
