@@ -80,7 +80,7 @@ export const workData = [
   {
     title: "",
     description: "",
-    bgImage: "/work-1.png",
+    bgImage: "/work-1.jpeg",
   },
   {
     title: "",
